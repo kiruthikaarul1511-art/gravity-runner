@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet"href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GRAVITY RUNNER G0026</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <header>
+        <h1>GRAVITY <span>RUNNER</span></h1>
+        <p>G0026 | DEFY GRAVITY</p>
+    </header>
+
+    <div class="dashboard">
+        <div>SCORE: <b id="score">0</b></div>
+        <div>TIME: <b id="time">0</b></div>
+        <div>LEVEL: <b id="level">01</b></div>
+        <div>GRAVITY: <b id="gravity">DOWN</b></div>
+    </div>
+
+    <div class="game-area">
+        <canvas id="gameCanvas" width="900" height="450"></canvas>
+
+        <div id="overlay">
+            <h2 id="overlayTitle">DEFY GRAVITY</h2>
+            <p id="overlayText">Run, switch gravity and avoid obstacles!</p>
+            <button id="overlayButton">START GAME</button>
+        </div>
+    </div>
+
+    <div class="buttons">
+        <button id="startBtn">START</button>
+        <button id="pauseBtn">PAUSE</button>
+        <button id="restartBtn">RESTART</button>
+        <button id="soundBtn">SOUND ON</button>
+    </div>
+
+    <div class="mobile-controls">
+        <button id="leftBtn">←</button>
+        <button id="flipBtn">FLIP ↕</button>
+        <button id="rightBtn">→</button>
+    </div>
+
+    <p class="instructions">
+        SPACE = FLIP GRAVITY | ARROW KEYS = MOVE | P = PAUSE
+    </p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

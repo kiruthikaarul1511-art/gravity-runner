@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080817;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    min-height: 100vh;
+}
+
+h1 {
+    color: #00eaff;
+    text-shadow: 0 0 15px #00eaff;
+    margin: 20px;
+}
+
+canvas {
+    border: 2px solid #00eaff;
+    box-shadow: 0 0 20px #7b2cff;
+    max-width: 95%;
+}
